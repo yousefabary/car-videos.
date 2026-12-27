@@ -1,4 +1,4 @@
-"""Runs jobs/current.json. mode "sheet": stills of each clip. mode "edit": see editor/edit.py."""
+"""Runs jobs/current.json. mode "sheet": stills of each clip. mode "edit": see editor/edit.py. mode "track": see editor/track.py."""
 import json,os,subprocess,sys,traceback
 jobs=json.load(open('jobs/current.json'));jobs=jobs if isinstance(jobs,list) else [jobs];os.makedirs('out',exist_ok=True);os.makedirs('/tmp/clips',exist_ok=True);log=[]
 UA='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36'
@@ -19,6 +19,8 @@ def main(job):
             log.append(f'{i}: {q.strip()}')
             d=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p],capture_output=True,text=True).stdout)
             subprocess.run(['ffmpeg','-v','error','-y','-i',p,'-vf',f'fps={min(2,24/d)},scale=180:320:force_original_aspect_ratio=decrease,pad=180:320,drawgrid=w=45:h=80:color=white@0.25,tile=12x2','-frames:v','1','-q:v','4',f'out/sheet-{i}.jpg'])
+    elif job['mode']=='track':
+        sys.path.insert(0,'editor');import track;track.run(ok,log)
     else:
         sys.path.insert(0,'editor');import edit;edit.make(job,ok,log)
 for j in jobs:
