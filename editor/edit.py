@@ -1,4 +1,5 @@
-"""Beat-cut editor. shot = [clip, out_seconds, src_start, speed, zoom0, zoom1, cx0, cy0, cx1, cy1]; clips with "hsv" follow the car by colour."""
+"""Beat-cut editor. shot = [clip, out_seconds, src_start, speed, zoom0, zoom1, cx0, cy0, cx1, cy1]; clips with "hsv" follow the car by colour.
+An optional 11th item is a path [[0 to 1 through the shot, centre x, centre y], ...] that the camera follows. Zoom under 1 (wide clips) shows more of the picture over a blurred background."""
 import cv2,numpy as np,subprocess
 from PIL import Image,ImageDraw,ImageFont
 W,H,FPS=1080,1920,30
@@ -25,10 +26,10 @@ def track(p,cfg,log):
 def make(job,clips,log):
     tr={str(c['id']):track(clips[str(c['id'])],c,log) for c in job['clips'] if 'hsv' in c}
     TX=[(a,b)+text(l,job['accent']) for a,b,l in job['text']];out=f"out/{job['name']}.mp4";lut=np.clip(255*((np.linspace(0,1,256)-.5)*1.1+.5),0,255).astype(np.uint8)
-    ff=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r 30 -i - -i {job["music"]} -c:v libx264 -preset medium -crf 20 -maxrate 14M -bufsize 28M -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -shortest {out}'.split(),stdin=subprocess.PIPE)
+    ff=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r 30 -i - -i {job["music"]} -c:v libx264 -preset medium -crf 22 -maxrate 7M -bufsize 14M -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -shortest {out}'.split(),stdin=subprocess.PIPE)
     T0=0
     for s in job['shots']:
-        cid,D,s0,sp,z0,z1,x0,y0,x1,y1=s;cid=str(cid);c=cv2.VideoCapture(clips[cid]);f=c.get(5);SW,SH=c.get(3),c.get(4);c.set(1,round(s0*f));cur=round(s0*f)-1;fr=None;N=round(D*FPS)
+        cid,D,s0,sp,z0,z1,x0,y0,x1,y1=s[:10];path=np.array(s[10],float) if len(s)>10 else None;cid=str(cid);c=cv2.VideoCapture(clips[cid]);f=c.get(5);SW,SH=c.get(3),c.get(4);c.set(1,round(s0*f));cur=round(s0*f)-1;fr=None;N=round(D*FPS)
         for k in range(N):
             want=int((s0+k/FPS*sp)*f)
             while cur<want or fr is None:
@@ -38,10 +39,15 @@ def make(job,clips,log):
                     ok,g=c.retrieve();fr=g if ok else fr
             t=T0+k/FPS;p=k/N;big=t>=4 and t%4<.5;ph=t%.5;z=z0+(z1-z0)*p;sx=0
             if t>=4:z*=1+(.13 if big else .06)*np.exp(-ph/.08);sx=(.016 if big else .006)*np.exp(-ph/.06)*np.sin(t*90)
-            if cid in tr:a,bx,by=tr[cid];st=s0+k/FPS*sp;cx,cy=np.interp(st,a,bx),np.interp(st,a,by)-.03
+            if path is not None:cx,cy=np.interp(p,path[:,0],path[:,1]),np.interp(p,path[:,0],path[:,2])
+            elif cid in tr:a,bx,by=tr[cid];st=s0+k/FPS*sp;cx,cy=np.interp(st,a,bx),np.interp(st,a,by)-.03
             else:cx,cy=x0+(x1-x0)*p,y0+(y1-y0)*p
-            sc=max(W/SW,H/SH)*z;w,h=W/sc,H/sc;X=np.clip((cx+sx)*SW-w/2,0,SW-w);Y=np.clip(cy*SH-h/2,0,SH-h)
+            sc=max(W/SW,H/SH)*z;w,h=W/sc,H/sc;X=np.clip((cx+sx)*SW-w/2,0,SW-w);Y=np.clip(cy*SH-h/2,0,SH-h) if h<=SH else (SH-h)/2
             o=cv2.LUT(cv2.warpAffine(fr,np.float32([[sc,0,-X*sc],[0,sc,-Y*sc]]),(W,H),flags=cv2.INTER_AREA if sc<1 else cv2.INTER_CUBIC),lut)
+            if h>SH+1:
+                y0b=int(np.ceil(-Y*sc))+1;y1b=int((SH-Y)*sc)-1
+                b=cv2.resize(fr,(96,54),interpolation=cv2.INTER_AREA)[:,33:63];b=cv2.GaussianBlur(cv2.resize(cv2.GaussianBlur(b,(0,0),2),(W,H),interpolation=cv2.INTER_CUBIC),(0,0),12)
+                b=(b*.45).astype(np.uint8);b[y0b:y1b]=o[y0b:y1b];o=b
             if t>=4 and k<3:o=cv2.addWeighted(o,1,np.full_like(o,255),.4*(1-k/3),0)
             for a,b,rgb,al in TX:
                 if a<=t<b:
