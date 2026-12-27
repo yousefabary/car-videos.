@@ -1,0 +1,20 @@
+26081802 https://videos.pexels.com/video-files/26081802/11929928_1440_2560_60fps.mp4 -> 200 100272977 
+35078286 https://www.pexels.com/download/video/35078286/ -> 200 212930091 
+26081803 https://www.pexels.com/download/video/26081803/ -> 200 14961434 
+26081801 https://www.pexels.com/download/video/26081801/ -> 200 85921725 
+35078285 https://www.pexels.com/download/video/35078285/ -> 200 76439789 
+31242238 https://www.pexels.com/download/video/31242238/ -> 200 8768150 
+29290602 https://videos.pexels.com/video-files/29290602/12632094_1440_2560_25fps.mp4 -> 200 12077839 
+31862458 https://www.pexels.com/download/video/31862458/ -> 200 19186805 
+32953598 https://www.pexels.com/download/video/32953598/ -> 200 20970451 
+33181839 https://www.pexels.com/download/video/33181839/ -> 200 11180004 
+26081802: stream|codec_type=video|width=1440|height=2560|r_frame_rate=60/1|duration=32.316667
+35078286: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30/1|duration=23.900000
+26081803: stream|codec_type=video|width=1080|height=1920|r_frame_rate=60/1|duration=17.216667
+26081801: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60/1|duration=15.250000
+35078285: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30/1|duration=12.800000
+31242238: stream|codec_type=video|width=1080|height=1920|r_frame_rate=30/1|duration=11.266667
+29290602: stream|codec_type=video|width=1440|height=2560|r_frame_rate=25/1|duration=6.000000
+31862458: stream|codec_type=video|width=1440|height=2560|r_frame_rate=30000/1001|duration=12.278933
+32953598: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30/1|duration=8.166667
+33181839: stream|codec_type=video|width=1440|height=2560|r_frame_rate=30/1|duration=5.033333
