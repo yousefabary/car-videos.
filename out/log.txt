@@ -1,84 +1,220 @@
-35078286 https://www.pexels.com/download/video/35078286/ -> 200 212930091 
-26081801 https://www.pexels.com/download/video/26081801/ -> 200 85921725 
-31242238 https://www.pexels.com/download/video/31242238/ -> 200 8768150 
-26081799 https://www.pexels.com/download/video/26081799/ -> 200 83270723 
-26081800 https://www.pexels.com/download/video/26081800/ -> 200 75622738 
-26083304 https://www.pexels.com/download/video/26083304/ -> 200 257748437 
-26083305 https://www.pexels.com/download/video/26083305/ -> 200 736025395 
-26083309 https://www.pexels.com/download/video/26083309/ -> 200 42110338 
-26083537 https://www.pexels.com/download/video/26083537/ -> 200 34130251 
-26083539 https://www.pexels.com/download/video/26083539/ -> 200 155632803 
-26100078 https://www.pexels.com/download/video/26100078/ -> 200 40663253 
-26100237 https://www.pexels.com/download/video/26100237/ -> 200 40663253 
-26100245 https://www.pexels.com/download/video/26100245/ -> 200 23913776 
-28543923 https://www.pexels.com/download/video/28543923/ -> 200 23913776 
-32729031 https://www.pexels.com/download/video/32729031/ -> 200 11387635 
-30678686 https://www.pexels.com/download/video/30678686/ -> 200 10115489 
-30678639 https://www.pexels.com/download/video/30678639/ -> 200 10915104 
-30604039 https://www.pexels.com/download/video/30604039/ -> 200 14890598 
-30604139 https://www.pexels.com/download/video/30604139/ -> 200 18620315 
-26256156 https://www.pexels.com/download/video/26256156/ -> 200 13276842 
-26221001 https://www.pexels.com/download/video/26221001/ -> 200 322238158 
-39499024 https://www.pexels.com/download/video/39499024/ -> 200 21280222 
-8562464 https://www.pexels.com/download/video/8562464/ -> 200 3923040 
-16001003 https://www.pexels.com/download/video/16001003/ -> 200 13015476 
-7727416 https://www.pexels.com/download/video/7727416/ -> 200 5981768 
-8443860 https://www.pexels.com/download/video/8443860/ -> 200 25791253 
-4568863 https://www.pexels.com/download/video/4568863/ -> 200 13294604 
-10825393 https://www.pexels.com/download/video/10825393/ -> 200 12828976 
-7700772 https://www.pexels.com/download/video/7700772/ -> 200 3238784 
-7700793 https://www.pexels.com/download/video/7700793/ -> 200 6608617 
-5951267 https://www.pexels.com/download/video/5951267/ -> 200 40526528 
-4922590 https://www.pexels.com/download/video/4922590/ -> 200 6253112 
-6872069 https://www.pexels.com/download/video/6872069/ -> 200 16268887 
-30225108 https://www.pexels.com/download/video/30225108/ -> 200 97110032 
-8345037 https://www.pexels.com/download/video/8345037/ -> 200 42396478 
-28385844 https://www.pexels.com/download/video/28385844/ -> 200 18206272 
-20667540 https://www.pexels.com/download/video/20667540/ -> 200 38222564 
-35078286: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30/1|duration=23.900000
-26081801: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60/1|duration=15.250000
-31242238: stream|codec_type=video|width=1080|height=1920|r_frame_rate=30/1|duration=11.266667
-26081799: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60/1|duration=12.550000
-26081800: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60/1|duration=14.650000
-26083304: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60/1|duration=43.616667
-26083305: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60/1|duration=114.666667
-26083309: stream|codec_type=video|width=1080|height=1920|r_frame_rate=60000/1001|duration=23.990633
-26083537: stream|codec_type=video|width=1080|height=1920|r_frame_rate=60/1|duration=17.600000
-26083539: stream|codec_type=video|width=1080|height=1920|r_frame_rate=60000/1001|duration=68.318250
-26100078: stream|codec_type=video|width=1080|height=1920|r_frame_rate=60000/1001|duration=23.857167
-26100237: stream|codec_type=video|width=1080|height=1920|r_frame_rate=60000/1001|duration=23.857167
-26100245: stream|codec_type=video|width=1080|height=1920|r_frame_rate=30/1|duration=24.933333
-28543923: stream|codec_type=video|width=1080|height=1920|r_frame_rate=30/1|duration=24.933333
-32729031: stream|codec_type=video|width=1080|height=1920|r_frame_rate=30/1|duration=6.733333
-30678686: stream|codec_type=video|width=1080|height=1920|r_frame_rate=60000/1001|duration=19.069050
-30678639: stream|codec_type=video|width=1920|height=1080|r_frame_rate=60000/1001|duration=24.858167
-30604039: stream|codec_type=video|width=1920|height=1080|r_frame_rate=60000/1001|duration=11.644967
-30604139: stream|codec_type=video|width=1920|height=1080|r_frame_rate=60000/1001|duration=18.201517
-26256156: stream|codec_type=video|width=1080|height=1920|r_frame_rate=30/1|duration=10.633333
-26221001: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60/1|duration=45.716667
-39499024: stream|codec_type=video|width=2160|height=3840|r_frame_rate=24/1|duration=7.166667
-8562464: stream|codec_type=video|width=1920|height=1080|r_frame_rate=30000/1001|duration=6.005000
-stream|codec_type=audio|r_frame_rate=0/0|duration=6.015000
-16001003: stream|codec_type=video|width=1920|height=1080|r_frame_rate=60/1|duration=17.233333
-stream|codec_type=audio|r_frame_rate=0/0|duration=17.280000
-7727416: stream|codec_type=video|width=1920|height=1080|r_frame_rate=25/1|duration=9.040000
-stream|codec_type=audio|r_frame_rate=0/0|duration=9.023333
-8443860: stream|codec_type=video|width=3840|height=2160|r_frame_rate=30/1|duration=8.800000
-stream|codec_type=audio|r_frame_rate=0/0|duration=8.788333
-4568863: stream|codec_type=video|width=1920|height=1080|r_frame_rate=30000/1001|duration=18.685000
-stream|codec_type=audio|r_frame_rate=0/0|duration=18.686667
-10825393: stream|codec_type=video|width=1920|height=1080|r_frame_rate=24/1|duration=18.750000
-stream|codec_type=audio|r_frame_rate=0/0|duration=18.751667
-7700772: stream|codec_type=video|width=1920|height=1080|r_frame_rate=24/1|duration=4.916667
-stream|codec_type=audio|r_frame_rate=0/0|duration=4.926667
-7700793: stream|codec_type=video|width=1920|height=1080|r_frame_rate=24/1|duration=10.083333
-stream|codec_type=audio|r_frame_rate=0/0|duration=10.090000
-5951267: stream|codec_type=video|width=4096|height=2160|r_frame_rate=25/1|duration=15.560000
-4922590: stream|codec_type=video|width=1920|height=1080|r_frame_rate=30000/1001|duration=10.076733
-6872069: stream|codec_type=video|width=2160|height=3840|r_frame_rate=25/1|duration=15.240000
-30225108: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30/1|duration=31.300000
-8345037: stream|codec_type=video|width=2160|height=3840|r_frame_rate=25/1|duration=16.240000
-28385844: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30000/1001|duration=6.206200
-stream|codec_type=data|r_frame_rate=0/0|duration=6.206200
-20667540: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60/1|duration=11.500000
-stream|codec_type=audio|r_frame_rate=0/0|duration=11.561667
+28927812 https://www.pexels.com/download/video/28927812/ -> 200 21408848 
+26289297 https://www.pexels.com/download/video/26289297/ -> 200 172316862 
+39281894 https://www.pexels.com/download/video/39281894/ -> 200 279495160 
+15774006 https://www.pexels.com/download/video/15774006/ -> 200 18928072 
+14912575 https://www.pexels.com/download/video/14912575/ -> 200 18223913 
+14912521 https://www.pexels.com/download/video/14912521/ -> 200 9096030 
+39263452 https://www.pexels.com/download/video/39263452/ -> 200 160464709 
+10825392 https://www.pexels.com/download/video/10825392/ -> 200 13858006 
+14854547 https://www.pexels.com/download/video/14854547/ -> 200 14925536 
+14854556 https://www.pexels.com/download/video/14854556/ -> 200 17187866 
+35662147 https://www.pexels.com/download/video/35662147/ -> 200 46744700 
+39305253 https://www.pexels.com/download/video/39305253/ -> 200 188550988 
+26050311 https://www.pexels.com/download/video/26050311/ -> 200 239362475 
+26261559 https://www.pexels.com/download/video/26261559/ -> 200 110915386 
+37707306 https://www.pexels.com/download/video/37707306/ -> 200 10153105 
+37961650 https://www.pexels.com/download/video/37961650/ -> 200 44549677 
+26285405 https://www.pexels.com/download/video/26285405/ -> 200 378565280 
+27974754 https://www.pexels.com/download/video/27974754/ -> 200 92626600 
+14856452 https://www.pexels.com/download/video/14856452/ -> 200 43797144 
+39741608 https://www.pexels.com/download/video/39741608/ -> 200 70180752 
+35661876 https://www.pexels.com/download/video/35661876/ -> 200 25096780 
+39392890 https://www.pexels.com/download/video/39392890/ -> 200 168098345 
+26262654 https://www.pexels.com/download/video/26262654/ -> 200 311266832 
+35661513 https://www.pexels.com/download/video/35661513/ -> 200 22747523 
+35661320 https://www.pexels.com/download/video/35661320/ -> 200 22092096 
+10825391 https://www.pexels.com/download/video/10825391/ -> 200 6023868 
+5309351 https://www.pexels.com/download/video/5309351/ -> 200 8185811 
+5309381 https://www.pexels.com/download/video/5309381/ -> 200 4099041 
+5309319 https://www.pexels.com/download/video/5309319/ -> 200 5613273 
+16976173 https://www.pexels.com/download/video/16976173/ -> 200 11826126 
+5309379 https://www.pexels.com/download/video/5309379/ -> 200 6781824 
+5309345 https://www.pexels.com/download/video/5309345/ -> 200 8145951 
+30254179 https://www.pexels.com/download/video/30254179/ -> 200 9482067 
+35585202 https://www.pexels.com/download/video/35585202/ -> 200 7990200 
+37184124 https://www.pexels.com/download/video/37184124/ -> 200 92413187 
+27215674 https://www.pexels.com/download/video/27215674/ -> 200 10166039 
+13358188 https://www.pexels.com/download/video/13358188/ -> 200 2899349 
+29498797 https://www.pexels.com/download/video/29498797/ -> 200 11727754 
+29498799 https://www.pexels.com/download/video/29498799/ -> 200 12248249 
+40449225 https://www.pexels.com/download/video/40449225/ -> 200 10456953 
+27975022 https://www.pexels.com/download/video/27975022/ -> 200 55323496 
+28348067 https://www.pexels.com/download/video/28348067/ -> 200 11451010 
+32098956 https://www.pexels.com/download/video/32098956/ -> 200 55303133 
+40575061 https://www.pexels.com/download/video/40575061/ -> 200 10800710 
+30794587 https://www.pexels.com/download/video/30794587/ -> 200 12433299 
+27975023 https://www.pexels.com/download/video/27975023/ -> 200 11451010 
+40454624 https://www.pexels.com/download/video/40454624/ -> 200 11214919 
+40481550 https://www.pexels.com/download/video/40481550/ -> 200 77976195 
+28512834 https://www.pexels.com/download/video/28512834/ -> 200 98352316 
+27638883 https://www.pexels.com/download/video/27638883/ -> 200 34718634 
+26665305 https://www.pexels.com/download/video/26665305/ -> 200 76862260 
+31934780 https://www.pexels.com/download/video/31934780/ -> 200 47320961 
+26545822 https://www.pexels.com/download/video/26545822/ -> 200 34426855 
+34925342 https://www.pexels.com/download/video/34925342/ -> 200 153665098 
+32534340 https://www.pexels.com/download/video/32534340/ -> 200 293064210 
+28178816 https://www.pexels.com/download/video/28178816/ -> 200 37512483 
+39367250 https://www.pexels.com/download/video/39367250/ -> 200 69799852 
+27552152 https://www.pexels.com/download/video/27552152/ -> 200 33609930 
+31894910 https://www.pexels.com/download/video/31894910/ -> 200 81865945 
+27552132 https://www.pexels.com/download/video/27552132/ -> 200 10744433 
+37154608 https://www.pexels.com/download/video/37154608/ -> 200 66697997 
+26760426 https://www.pexels.com/download/video/26760426/ -> 200 37448151 
+14305787 https://www.pexels.com/download/video/14305787/ -> 200 71497782 
+32554171 https://www.pexels.com/download/video/32554171/ -> 200 71511889 
+28178827 https://www.pexels.com/download/video/28178827/ -> 200 34621136 
+39892795 https://www.pexels.com/download/video/39892795/ -> 200 18374637 
+30396996 https://www.pexels.com/download/video/30396996/ -> 200 23176922 
+32554112 https://www.pexels.com/download/video/32554112/ -> 200 19968672 
+26799945 https://www.pexels.com/download/video/26799945/ -> 200 43274610 
+32554124 https://www.pexels.com/download/video/32554124/ -> 200 24450060 
+28178813 https://www.pexels.com/download/video/28178813/ -> 200 41816189 
+28385817 https://www.pexels.com/download/video/28385817/ -> 200 26174451 
+27552209 https://www.pexels.com/download/video/27552209/ -> 200 70744893 
+31901418 https://www.pexels.com/download/video/31901418/ -> 200 20916179 
+32902284 https://www.pexels.com/download/video/32902284/ -> 200 17570234 
+39367273 https://www.pexels.com/download/video/39367273/ -> 200 67132812 
+30383837 https://www.pexels.com/download/video/30383837/ -> 200 19079854 
+33622690 https://www.pexels.com/download/video/33622690/ -> 200 6833401 
+30383847 https://www.pexels.com/download/video/30383847/ -> 200 13754630 
+32558687 https://www.pexels.com/download/video/32558687/ -> 200 17703717 
+32554170 https://www.pexels.com/download/video/32554170/ -> 200 27653451 
+32555645 https://www.pexels.com/download/video/32555645/ -> 200 23262169 
+30323347 https://www.pexels.com/download/video/30323347/ -> 200 15289331 
+30383937 https://www.pexels.com/download/video/30383937/ -> 200 10846947 
+32534342 https://www.pexels.com/download/video/32534342/ -> 200 191652826 
+9606647 https://www.pexels.com/download/video/9606647/ -> 200 19439622 
+9606708 https://www.pexels.com/download/video/9606708/ -> 200 63852883 
+32729030 https://www.pexels.com/download/video/32729030/ -> 200 11251493 
+32729029 https://www.pexels.com/download/video/32729029/ -> 200 17737764 
+28927812: stream|codec_type=video|width=3840|height=2160|r_frame_rate=30/1|duration=4.966667
+26289297: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60/1|duration=12.166667
+39281894: stream|codec_type=video|width=3840|height=2160|r_frame_rate=25/1|duration=50.560000
+stream|codec_type=data|r_frame_rate=0/0|duration=50.560000
+15774006: stream|codec_type=video|width=1920|height=1080|r_frame_rate=60/1|duration=25.533333
+stream|codec_type=audio|r_frame_rate=0/0|duration=25.535000
+14912575: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60/1|duration=5.966667
+14912521: stream|codec_type=video|width=1440|height=2562|r_frame_rate=60/1|duration=7.516667
+stream|codec_type=audio|r_frame_rate=0/0|duration=7.530000
+39263452: stream|codec_type=video|width=3840|height=2160|r_frame_rate=25/1|duration=33.160000
+stream|codec_type=data|r_frame_rate=0/0|duration=33.160000
+10825392: stream|codec_type=video|width=1920|height=1080|r_frame_rate=24/1|duration=19.541667
+stream|codec_type=audio|r_frame_rate=0/0|duration=19.561667
+14854547: stream|codec_type=video|width=3840|height=2160|r_frame_rate=30000/1001|duration=4.470000
+stream|codec_type=audio|r_frame_rate=0/0|duration=4.480000
+14854556: stream|codec_type=video|width=3840|height=2160|r_frame_rate=30000/1001|duration=4.736667
+stream|codec_type=audio|r_frame_rate=0/0|duration=4.756667
+35662147: stream|codec_type=video|width=1920|height=1080|r_frame_rate=120000/1001|duration=37.562525
+39305253: stream|codec_type=video|width=3840|height=2160|r_frame_rate=25/1|duration=34.600000
+stream|codec_type=data|r_frame_rate=0/0|duration=34.600000
+26050311: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60/1|duration=43.533333
+26261559: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60/1|duration=7.766667
+37707306: stream|codec_type=video|width=1080|height=1920|r_frame_rate=30/1|duration=20.600000
+37961650: stream|codec_type=video|width=2048|height=1080|r_frame_rate=25/1|duration=101.960000
+26285405: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60/1|duration=28.450000
+27974754: stream|codec_type=video|width=3840|height=2160|r_frame_rate=60000/1001|duration=11.444767
+stream|codec_type=data|r_frame_rate=0/0|duration=11.444767
+14856452: stream|codec_type=video|width=3840|height=2160|r_frame_rate=30000/1001|duration=13.513333
+stream|codec_type=audio|r_frame_rate=0/0|duration=13.525000
+39741608: stream|codec_type=video|width=3840|height=2160|r_frame_rate=60000/1001|duration=12.729383|
+35661876: stream|codec_type=video|width=1920|height=1080|r_frame_rate=120000/1001|duration=18.209858
+39392890: stream|codec_type=video|width=3840|height=2160|r_frame_rate=25/1|duration=31.800000
+stream|codec_type=data|r_frame_rate=0/0|duration=31.800000
+26262654: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60/1|duration=22.083333
+35661513: stream|codec_type=video|width=1920|height=1080|r_frame_rate=120000/1001|duration=15.940925
+35661320: stream|codec_type=video|width=1920|height=1080|r_frame_rate=120000/1001|duration=15.648967
+10825391: stream|codec_type=video|width=1280|height=720|r_frame_rate=24/1|duration=18.958333
+stream|codec_type=audio|r_frame_rate=0/0|duration=18.965000
+5309351: stream|codec_type=video|width=1280|height=720|r_frame_rate=25/1|duration=27.800000
+5309381: stream|codec_type=video|width=1280|height=720|r_frame_rate=25/1|duration=19.880000
+5309319: stream|codec_type=video|width=1920|height=1080|r_frame_rate=25/1|duration=8.600000
+16976173: stream|codec_type=video|width=1920|height=1080|r_frame_rate=24/1|duration=16.500000
+stream|codec_type=audio|r_frame_rate=0/0|duration=16.553333
+5309379: stream|codec_type=video|width=1920|height=1080|r_frame_rate=25/1|duration=10.240000
+5309345: stream|codec_type=video|width=1920|height=1080|r_frame_rate=25/1|duration=14.960000
+30254179: stream|codec_type=video|width=1920|height=1080|r_frame_rate=25/1|duration=14.960000
+35585202: stream|codec_type=video|width=1080|height=1920|r_frame_rate=30/1|duration=6.133333
+37184124: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60000/1001|duration=21.621600
+stream|codec_type=data|r_frame_rate=0/0|duration=21.621600
+27215674: stream|codec_type=video|width=1080|height=1920|r_frame_rate=30/1|duration=9.633333
+13358188: stream|codec_type=video|width=1080|height=1920|r_frame_rate=60/1|duration=3.783333
+stream|codec_type=audio|r_frame_rate=0/0|duration=3.796667
+29498797: stream|codec_type=video|width=4070|height=2160|r_frame_rate=24/1|duration=10.416667
+stream|codec_type=data|r_frame_rate=0/0|duration=10.416667
+29498799: stream|codec_type=video|width=4070|height=2160|r_frame_rate=24/1|duration=10.416667
+stream|codec_type=data|r_frame_rate=0/0|duration=10.416667
+40449225: stream|codec_type=video|width=2160|height=3840|r_frame_rate=50/1|duration=7.600000
+stream|codec_type=data|r_frame_rate=0/0|duration=7.600000
+27975022: stream|codec_type=video|width=1920|height=1080|r_frame_rate=30000/1001|duration=36.202833
+stream|codec_type=data|r_frame_rate=0/0|duration=36.202833
+28348067: stream|codec_type=video|width=1920|height=1080|r_frame_rate=30000/1001|duration=7.841167
+stream|codec_type=data|r_frame_rate=0/0|duration=7.841167
+32098956: stream|codec_type=video|width=3840|height=2160|r_frame_rate=24000/1001|duration=15.890875
+stream|codec_type=data|r_frame_rate=0/0|duration=15.890875
+40575061: stream|codec_type=video|width=2160|height=3840|r_frame_rate=50/1|duration=6.840000
+stream|codec_type=data|r_frame_rate=0/0|duration=6.840000
+30794587: stream|codec_type=video|width=1920|height=1080|r_frame_rate=60000/1001|duration=20.937583
+27975023: stream|codec_type=video|width=1920|height=1080|r_frame_rate=30000/1001|duration=7.841167
+stream|codec_type=data|r_frame_rate=0/0|duration=7.841167
+40454624: stream|codec_type=video|width=2160|height=3840|r_frame_rate=50/1|duration=12.560000
+stream|codec_type=data|r_frame_rate=0/0|duration=12.560000
+40481550: stream|codec_type=video|width=2160|height=3840|r_frame_rate=50/1|duration=11.500000
+stream|codec_type=data|r_frame_rate=0/0|duration=11.500000
+28512834: stream|codec_type=video|width=1080|height=1920|r_frame_rate=30/1|duration=49.666667
+27638883: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30000/1001|duration=18.018000
+stream|codec_type=data|r_frame_rate=0/0|duration=18.018000
+26665305: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30000/1001|duration=34.134100
+stream|codec_type=data|r_frame_rate=0/0|duration=34.134100
+31934780: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30/1|duration=16.366667
+26545822: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30000/1001|duration=24.057367
+stream|codec_type=data|r_frame_rate=0/0|duration=24.057367
+34925342: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60/1|duration=15.133333
+32534340: stream|codec_type=video|width=3840|height=2160|r_frame_rate=60000/1001|duration=24.024000
+28178816: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30000/1001|duration=10.276933
+stream|codec_type=data|r_frame_rate=0/0|duration=10.276933
+39367250: stream|codec_type=video|width=3840|height=2160|r_frame_rate=25/1|duration=17.160000
+27552152: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30000/1001|duration=20.286933
+stream|codec_type=data|r_frame_rate=0/0|duration=20.286933
+31894910: stream|codec_type=video|width=3840|height=2160|r_frame_rate=60000/1001|duration=36.419717
+stream|codec_type=data|r_frame_rate=0/0|duration=36.419717
+27552132: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30000/1001|duration=5.338667
+stream|codec_type=data|r_frame_rate=0/0|duration=5.338667
+37154608: stream|codec_type=video|width=3840|height=2160|r_frame_rate=60000/1001|duration=25.025000
+stream|codec_type=data|r_frame_rate=0/0|duration=25.025000
+26760426: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30000/1001|duration=17.784433
+stream|codec_type=data|r_frame_rate=0/0|duration=17.784433
+14305787: stream|codec_type=video|width=2160|height=3840|r_frame_rate=24000/1001|duration=22.646667
+stream|codec_type=audio|r_frame_rate=0/0|duration=22.698333
+32554171: stream|codec_type=video|width=1920|height=1080|r_frame_rate=120000/1001|duration=17.242225
+28178827: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30000/1001|duration=11.011000
+stream|codec_type=data|r_frame_rate=0/0|duration=11.011000
+39892795: stream|codec_type=video|width=1440|height=2560|r_frame_rate=30000/1001|duration=6.606600
+stream|codec_type=data|r_frame_rate=0/0|duration=6.606600
+30396996: stream|codec_type=video|width=1920|height=1080|r_frame_rate=60000/1001|duration=9.042367
+32554112: stream|codec_type=video|width=1920|height=1080|r_frame_rate=120000/1001|duration=7.565892
+26799945: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30000/1001|duration=22.022000
+stream|codec_type=data|r_frame_rate=0/0|duration=22.022000
+32554124: stream|codec_type=video|width=1920|height=1080|r_frame_rate=120000/1001|duration=6.823483
+28178813: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30000/1001|duration=11.277933
+stream|codec_type=data|r_frame_rate=0/0|duration=11.277933
+28385817: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30000/1001|duration=8.575233
+stream|codec_type=data|r_frame_rate=0/0|duration=8.575233
+27552209: stream|codec_type=video|width=2160|height=3840|r_frame_rate=30000/1001|duration=36.302933
+stream|codec_type=data|r_frame_rate=0/0|duration=36.302933
+31901418: stream|codec_type=video|width=2160|height=3840|r_frame_rate=100/1|duration=8.640000
+32902284: stream|codec_type=video|width=1080|height=1920|r_frame_rate=60/1|duration=9.750000
+39367273: stream|codec_type=video|width=3840|height=2160|r_frame_rate=25/1|duration=11.760000
+30383837: stream|codec_type=video|width=1920|height=1080|r_frame_rate=60000/1001|duration=10.410400
+33622690: stream|codec_type=video|width=1920|height=1080|r_frame_rate=25/1|duration=5.760000
+stream|codec_type=data|r_frame_rate=0/0|duration=5.760000
+30383847: stream|codec_type=video|width=1920|height=1080|r_frame_rate=60000/1001|duration=6.706700
+32558687: stream|codec_type=video|width=1920|height=1080|r_frame_rate=120000/1001|duration=6.639967
+32554170: stream|codec_type=video|width=1920|height=1080|r_frame_rate=120000/1001|duration=8.024683
+32555645: stream|codec_type=video|width=1920|height=1080|r_frame_rate=120000/1001|duration=6.222883
+30323347: stream|codec_type=video|width=1920|height=1080|r_frame_rate=120000/1001|duration=4.354350
+30383937: stream|codec_type=video|width=1920|height=1080|r_frame_rate=60000/1001|duration=5.055050
+32534342: stream|codec_type=video|width=2160|height=3840|r_frame_rate=60000/1001|duration=21.021000
+9606647: stream|codec_type=video|width=3840|height=2160|r_frame_rate=25/1|duration=12.040000
+9606708: stream|codec_type=video|width=3840|height=2160|r_frame_rate=25/1|duration=23.920000
+32729030: stream|codec_type=video|width=1080|height=1920|r_frame_rate=30/1|duration=6.266667
+32729029: stream|codec_type=video|width=1080|height=1920|r_frame_rate=30/1|duration=9.966667
