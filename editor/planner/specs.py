@@ -36,4 +36,6 @@ SP={
 'tandem':(C,{35661876:None,35662147:None},["TANDEM","DRIFT"],["SO","CLOSE"],(255,90,120),{}),
 'blue-drift':(C,{39281894:None,39263452:None},["DRIFT","ATTACK"],["TIRE","KILLER"],(90,210,255),{}),
 'black-drift':(C,{39305253:None,39392890:None},["NUMBER","88"],["SMOKE","SIGNAL"],(170,140,255),{}),
+'long-drift':(C,{4568863:[(3,15.6)],16001003:[(0,6.8),(9,16.8)],10825392:None,29408198:None,29408199:None},["DRIFT","MADNESS"],["TIRES","CRYING"],(170,255,70),{}),
+'long-supercars':(C,{5309351:None,5309381:None,16976173:[(0,9)],27975022:None,5098992:[(0,40)]},["SUPERCARS"],["PICK","YOUR KEY"],(255,80,70),{}),
 }
