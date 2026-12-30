@@ -25,7 +25,7 @@ def load(i,kind):
     g=np.exp(-.5*(np.arange(-6,7)/2.0)**2);g/=g.sum();S=lambda v:np.convolve(np.pad(v,6,'edge'),g,'valid')
     return dict(id=i,ts=ts,ok=ok,x=S(x),y=S(y),w=S(w),h=S(h),land=land,fps=j['fps'],dur=j['dur'],W=W,H=H)
 def build(name,seed):
-    kind,cl,hook,mid,acc,o=SP[name];lng=name.startswith('long-');DUR=D64 if lng else D32;NS=len(DUR);LS=NS-1;R=np.random.default_rng(seed)
+    kind,cl,hook,mid,acc,o=SP.get(name) or SP[name.replace('long-','',1)];lng=name.startswith('long-');DUR=D64 if lng else D32;NS=len(DUR);LS=NS-1;R=np.random.default_rng(seed)
     cs=[load(i,kind) for i in cl]
     fs=6.0;tot=0
     for c,(i,rg) in zip(cs,cl.items()):
