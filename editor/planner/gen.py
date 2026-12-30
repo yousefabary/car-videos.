@@ -85,6 +85,6 @@ def build(name,seed):
     print(f"{name:15s} usable {tot:5.1f}s speed {sp0:.2f} repeats {rep} clips {cnt}")
     calls=[["SOUND ON","WAIT FOR IT"],["TURN IT","UP"],["VOLUME","TO MAX"],["HEADPHONES","ON"]][seed%4]
     return dict(mode='edit',name=name,accent=list(acc),music=f'music/{name}.m4a',clips=[{'id':i} for i in cl if cnt[i]],shots=shots,
-        text=[[0,2,hook],[2,4,calls],[4,5,[["BOOM"],["LET'S GO"],["SEND IT"]][seed%3]],[18,20,mid],[sum(DUR)-4,sum(DUR),["FOLLOW","FOR MORE"]]]+([[36,37,["AGAIN"]]] if lng else []))
+        text=[])  # Emma, Dec 30: nothing written on the videos
 if __name__=='__main__':
     names=sys.argv[2:] or list(SP);L=list(SP);J=[build(n,L.index(n)+1) for n in names];json.dump(J,open(sys.argv[1],'w'))
