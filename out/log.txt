@@ -3,10 +3,53 @@
 10825392 https://www.pexels.com/download/video/10825392/ -> 200 13858006 
 29408198 https://www.pexels.com/download/video/29408198/ -> 200 18022074 
 29408199 https://www.pexels.com/download/video/29408199/ -> 200 19053100 
-out/long-drift.mp4 64s
+song aiwa: 403 0 text/plain;charset=UTF-8 curl: (22) The requested URL returned error: 403
+
+Traceback (most recent call last):
+  File "/home/runner/work/car-videos./car-videos./editor/run.py", line 27, in <module>
+    try:main(j)
+        ~~~~^^^
+  File "/home/runner/work/car-videos./car-videos./editor/run.py", line 25, in main
+    sys.path.insert(0,'editor');import edit;edit.make(job,ok,log)
+                                            ~~~~~~~~~^^^^^^^^^^^^
+  File "/home/runner/work/car-videos./car-videos./editor/edit.py", line 37, in make
+    if au is None:mp,ms=song(job['song'],K,tot,log);au=['-ss',f'{ms:.3f}','-t',f'{tot:.3f}','-i',mp,'-map','0:v','-map','1:a','-af',f'afade=t=out:st={tot-1.2:.3f}:d=1.2']
+                        ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/car-videos./car-videos./editor/edit.py", line 32, in song
+    cand=np.arange(4*K+.1,max(4*K+.2,d-total+4*K-.5),.05);best=max(cand,key=lambda t:m(t,min(d,t+8))-1.0*m(max(0,t-4),t))
+                                                               ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/car-videos./car-videos./editor/edit.py", line 32, in <lambda>
+    cand=np.arange(4*K+.1,max(4*K+.2,d-total+4*K-.5),.05);best=max(cand,key=lambda t:m(t,min(d,t+8))-1.0*m(max(0,t-4),t))
+                                                                                     ~^^^^^^^^^^^^^^
+  File "/home/runner/work/car-videos./car-videos./editor/edit.py", line 31, in <lambda>
+    x=np.frombuffer(raw,np.float32);h=80;e=np.sqrt((x[:len(x)//h*h].reshape(-1,h)**2).mean(1)+1e-9);d=len(e)/100;c=np.cumsum(np.r_[0,e]);m=lambda a,b:(c[int(b*100)]-c[int(a*100)])/((b-a)*100)
+                                                                                                                                                                     ~^^^^^^^^^^^^
+IndexError: index 467 is out of bounds for axis 0 with size 1
+
 5309351 https://www.pexels.com/download/video/5309351/ -> 200 8185811 
 5309381 https://www.pexels.com/download/video/5309381/ -> 200 4099041 
 16976173 https://www.pexels.com/download/video/16976173/ -> 200 11826126 
 27975022 https://www.pexels.com/download/video/27975022/ -> 200 55323496 
 5098992 https://www.pexels.com/download/video/5098992/ -> 200 34106493 
-out/long-supercars.mp4 64s
+song arabiannights: 403 0 text/plain;charset=UTF-8 curl: (22) The requested URL returned error: 403
+
+Traceback (most recent call last):
+  File "/home/runner/work/car-videos./car-videos./editor/run.py", line 27, in <module>
+    try:main(j)
+        ~~~~^^^
+  File "/home/runner/work/car-videos./car-videos./editor/run.py", line 25, in main
+    sys.path.insert(0,'editor');import edit;edit.make(job,ok,log)
+                                            ~~~~~~~~~^^^^^^^^^^^^
+  File "/home/runner/work/car-videos./car-videos./editor/edit.py", line 37, in make
+    if au is None:mp,ms=song(job['song'],K,tot,log);au=['-ss',f'{ms:.3f}','-t',f'{tot:.3f}','-i',mp,'-map','0:v','-map','1:a','-af',f'afade=t=out:st={tot-1.2:.3f}:d=1.2']
+                        ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/car-videos./car-videos./editor/edit.py", line 32, in song
+    cand=np.arange(4*K+.1,max(4*K+.2,d-total+4*K-.5),.05);best=max(cand,key=lambda t:m(t,min(d,t+8))-1.0*m(max(0,t-4),t))
+                                                               ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/car-videos./car-videos./editor/edit.py", line 32, in <lambda>
+    cand=np.arange(4*K+.1,max(4*K+.2,d-total+4*K-.5),.05);best=max(cand,key=lambda t:m(t,min(d,t+8))-1.0*m(max(0,t-4),t))
+                                                                                     ~^^^^^^^^^^^^^^
+  File "/home/runner/work/car-videos./car-videos./editor/edit.py", line 31, in <lambda>
+    x=np.frombuffer(raw,np.float32);h=80;e=np.sqrt((x[:len(x)//h*h].reshape(-1,h)**2).mean(1)+1e-9);d=len(e)/100;c=np.cumsum(np.r_[0,e]);m=lambda a,b:(c[int(b*100)]-c[int(a*100)])/((b-a)*100)
+                                                                                                                                                                     ~^^^^^^^^^^^^
+IndexError: index 382 is out of bounds for axis 0 with size 1
