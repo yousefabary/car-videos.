@@ -1,0 +1,4 @@
+35661876 https://www.pexels.com/download/video/35661876/ -> 200 25096780 
+35662147 https://www.pexels.com/download/video/35662147/ -> 200 46744700 
+song arabian-trap-ethnic-powerful: 109s bpm 150.00 drop 12.80s bass 0.02 0.06 0.25 0.30 0.30 0.32 0.15 0.29 0.31 0.29 0.32 0.10 0.07 0.25 0.28 0.28 0.30
+out/ar-tandem.mp4 51.2s
