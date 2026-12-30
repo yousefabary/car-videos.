@@ -1,16 +1,28 @@
-song a-arabian-trap-royalty-free-music: RuntimeError('song a-arabian-trap-royalty-free-music: 404 0 curl: (22) The requested URL returned error: 404\n')
-song arabian-cinematic-trap-royalty-free-music: 89s bpm 105.11 drop 13.25s bass 0.04 0.06 0.38 0.48 0.43 0.47 0.44 0.16 0.04 0.44 0.46 0.44 0.46 0.45
-song arabian-dance-royalty-free-music: 146s bpm 150.00 drop 81.94s bass 0.02 0.02 0.03 0.22 0.32 0.28 0.29 0.27 0.31 0.24 0.06 0.02 0.06 0.13 0.30 0.28 0.31 0.27 0.29 0.27 0.30 0.28 0.30 0.15
-song arabian-trap-ethnic-powerful: 109s bpm 150.00 drop 12.80s bass 0.02 0.06 0.25 0.30 0.30 0.32 0.15 0.29 0.31 0.29 0.32 0.10 0.07 0.25 0.28 0.28 0.30
-song arabian-trap-royalty-free-music: 117s bpm 87.49 drop 13.25s bass 0.08 0.07 0.37 0.43 0.42 0.46 0.39 0.40 0.42 0.12 0.07 0.31 0.46 0.41 0.44 0.39 0.41 0.42 0.32
-song arabian-trap: 90s bpm 100.04 drop 9.43s bass 0.01 0.18 0.43 0.41 0.36 0.41 0.25 0.01 0.02 0.14 0.43 0.41 0.36 0.41
-song arabic-music-royalty-free-music: 119s bpm 99.99 drop 10.34s bass 0.06 0.11 0.28 0.32 0.30 0.32 0.27 0.33 0.14 0.06 0.07 0.03 0.26 0.32 0.29 0.31 0.30 0.32 0.25
-song arabic-trap-royalty-free-music: 83s bpm 150.00 drop 16.00s bass 0.02 0.07 0.17 0.31 0.31 0.31 0.38 0.04 0.10 0.29 0.32 0.30 0.34
+4568863 https://www.pexels.com/download/video/4568863/ -> 200 13294604 
+16001003 https://www.pexels.com/download/video/16001003/ -> 200 13015476 
+10825392 https://www.pexels.com/download/video/10825392/ -> 200 13858006 
+29408198 https://www.pexels.com/download/video/29408198/ -> 200 18022074 
+29408199 https://www.pexels.com/download/video/29408199/ -> 200 19053100 
 song arabic-trap: 90s bpm 125.00 drop 9.22s bass 0.01 0.12 0.28 0.26 0.27 0.24 0.15 0.01 0.02 0.13 0.28 0.26 0.28 0.26
-song blade-wild-arabian-trap: 120s bpm 146.24 drop 16.69s bass 0.02 0.04 0.11 0.41 0.41 0.42 0.41 0.42 0.40 0.42 0.17 0.13 0.23 0.40 0.41 0.45 0.44 0.36 0.04
-song amber-anubis-arabian-dubstep: 133s bpm 97.49 drop 16.25s bass 0.02 0.04 0.11 0.44 0.44 0.39 0.40 0.40 0.41 0.41 0.17 0.13 0.27 0.40 0.40 0.41 0.42 0.40 0.40 0.38 0.22
-song sultan-khan-arabian-dubstep: 131s bpm 129.97 drop 16.77s bass 0.03 0.05 0.12 0.44 0.41 0.38 0.42 0.36 0.42 0.38 0.14 0.12 0.23 0.42 0.39 0.37 0.33 0.35 0.38 0.38 0.14
-song xenon-cobra-arabian-dubstep: 131s bpm 113.68 drop 16.65s bass 0.02 0.02 0.12 0.39 0.44 0.35 0.37 0.37 0.35 0.38 0.17 0.13 0.24 0.36 0.38 0.39 0.39 0.34 0.34 0.36 0.13
-song oriental-trap-arabian-epic: 117s bpm 140.01 drop 13.35s bass 0.12 0.11 0.36 0.46 0.44 0.48 0.42 0.44 0.43 0.22 0.11 0.30 0.48 0.44 0.45 0.42 0.44 0.44 0.35
-song the-arabian-trap: 80s bpm 99.97 drop 7.66s bass 0.01 0.11 0.31 0.28 0.28 0.29 0.14 0.01 0.31 0.25 0.33 0.28 0.25
+out/ar-drift.mp4 61.4s
+5309351 https://www.pexels.com/download/video/5309351/ -> 200 8185811 
+5309381 https://www.pexels.com/download/video/5309381/ -> 200 4099041 
+16976173 https://www.pexels.com/download/video/16976173/ -> 200 11826126 
+27975022 https://www.pexels.com/download/video/27975022/ -> 200 55323496 
+5098992 https://www.pexels.com/download/video/5098992/ -> 200 34106493 
+song arabian-cinematic-trap-royalty-free-music: 89s bpm 105.11 drop 13.25s bass 0.04 0.06 0.38 0.48 0.43 0.47 0.44 0.16 0.04 0.44 0.46 0.44 0.46 0.45
+out/ar-supercars.mp4 73.1s
+26256381 https://www.pexels.com/download/video/26256381/ -> 200 832840831 
+song arabian-trap: 90s bpm 100.04 drop 9.43s bass 0.01 0.18 0.43 0.41 0.36 0.41 0.25 0.01 0.02 0.14 0.43 0.41 0.36 0.41
+out/ar-e36-burnout.mp4 76.8s
+32779590 https://www.pexels.com/download/video/32779590/ -> 200 36890805 
+36110192 https://www.pexels.com/download/video/36110192/ -> 200 40829606 
+36110193 https://www.pexels.com/download/video/36110193/ -> 200 34662368 
+39421357 https://www.pexels.com/download/video/39421357/ -> 200 10720525 
+7727416 https://www.pexels.com/download/video/7727416/ -> 200 5981768 
 song middle-east-dance: 121s bpm 95.00 drop 10.06s bass 0.00 0.08 0.25 0.24 0.21 0.25 0.26 0.25 0.14 0.05 0.05 0.09 0.24 0.20 0.24 0.22 0.26 0.25 0.14 0.00
+out/ar-lambo.mp4 80.8s
+39281894 https://www.pexels.com/download/video/39281894/ -> 200 279495160 
+39263452 https://www.pexels.com/download/video/39263452/ -> 200 160464709 
+song the-arabian-trap: 80s bpm 99.97 drop 7.66s bass 0.01 0.11 0.31 0.28 0.28 0.29 0.14 0.01 0.31 0.25 0.33 0.28 0.25
+out/ar-blue-drift.mp4 76.8s
