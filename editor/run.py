@@ -9,6 +9,12 @@ def get(i,url=None):
         log.append(f'{i} {u} -> {r.stdout} {r.stderr.strip()[:150]}')
         if r.returncode==0 and os.path.getsize(p)>200000:return p
 def main(job):
+    if job['mode']=='songs':
+        sys.path.insert(0,'editor');import edit
+        for g in job['songs']:
+            try:edit.song(g,None,128,log)
+            except Exception as x:log.append(f"song {g['name']}: {x!r}")
+        return
     ok={}
     for c in job['clips']:
         p=get(c['id'],c.get('url'))

@@ -23,18 +23,28 @@ def track(p,cfg,log):
         n+=1
     g=cv2.getGaussianKernel(15,3).ravel();P=lambda v:np.convolve(np.pad(np.array(v),7,'edge'),g,'valid');log.append(f'track hits {hit}/{len(xs)}')
     return np.arange(len(xs))*4/f,P(xs),P(ys)
-def song(name,K,total,log):
-    """Free song from ncs.io. Only cut to fit, never changed; the file itself is not saved in the repo. Returns path and start so the drop lands on beat 8."""
-    p=f'/tmp/{name}.audio'
-    q=subprocess.run(['curl','-sSL','--fail','-m','200','-A','Mozilla/5.0','-o',p,'-w','%{http_code} %{size_download} %{content_type}',f'https://ncs.io/api/download/{name}'],capture_output=True,text=True);log.append(f'song {name}: {q.stdout} {q.stderr[:200]}')
-    raw=subprocess.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar','8000','-af','lowpass=f=140','-f','f32le','-'],capture_output=True).stdout
-    x=np.frombuffer(raw,np.float32);h=80;e=np.sqrt((x[:len(x)//h*h].reshape(-1,h)**2).mean(1)+1e-9);d=len(e)/100;c=np.cumsum(np.r_[0,e]);m=lambda a,b:(c[int(b*100)]-c[int(a*100)])/((b-a)*100)
-    cand=np.arange(4*K+.1,max(4*K+.2,d-total+4*K-.5),.05);best=max(cand,key=lambda t:m(t,min(d,t+8))-1.0*m(max(0,t-4),t))
-    a=int((best-.35)*100);seg=np.diff(e[a:a+70]);drop=(a+int(np.argmax(seg)))/100
-    log.append(f'song {name}: {d:.1f}s, drop at {drop:.2f}s, bass by 4s: '+' '.join(f'{m(i,i+4)/e.max():.2f}' for i in range(0,int(d)-4,4)));return p,max(0,drop-4*K)
+def song(sg,bpm,beats,log):
+    """Real song with a licence that allows it. sg = {"name","url"}. Only cut to fit, never changed; the file itself is never saved in the repo.
+    Returns path, start (so the drop lands on beat 8) and bpm (measured when not given)."""
+    p=f"/tmp/{sg['name']}.audio";q=subprocess.run(['curl','-sSL','--fail','-m','200','-o',p,'-w','%{http_code} %{size_download}',sg['url']],capture_output=True,text=True)
+    if q.returncode:raise RuntimeError(f"song {sg['name']}: {q.stdout} {q.stderr[:200]}")
+    dec=lambda af:np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar','8000','-af',af,'-f','f32le','-'],capture_output=True).stdout,np.float32)
+    env=lambda x:np.sqrt((x[:len(x)//40*40].reshape(-1,40)**2).mean(1)+1e-9)   # 200 per second
+    e=env(dec('lowpass=f=150'));w=env(dec('highpass=f=30'));n=min(len(e),len(w));e,w=e[:n],w[:n];d=n/200;t=np.arange(n)/200
+    on=np.maximum(0,np.diff(np.log(e+.01),prepend=np.log(e[0]+.01)))+.6*np.maximum(0,np.diff(np.log(w+.01),prepend=np.log(w[0]+.01)));on-=on.mean()
+    F=lambda b:np.exp(-2j*np.pi*b/60*t)@on
+    if not bpm:
+        g=np.arange(84,168,.1);pw=np.array([abs(F(b))+.6*abs(F(b*2))+.3*abs(F(b/2)) for b in g]);b0=g[pw.argmax()];g2=np.arange(b0-.15,b0+.15,.01);bpm=float(g2[np.argmax([abs(F(b)) +.6*abs(F(2*b)) for b in g2])])
+    T=60/bpm;ph=(-np.angle(F(bpm))/(2*np.pi))%1;c=np.cumsum(np.r_[0,e]);m=lambda x,y:(c[int(y*200)]-c[int(x*200)])/max(1,int(y*200)-int(x*200))
+    bt=(np.arange(int(d/T)-1)+ph)*T;L=beats*T;ok=[x for x in bt if x>=8*T-.05 and x-8*T+L<=d-.2 and x+16*T<d] or [bt[8]]
+    drop=max(ok,key=lambda x:m(x,x+16*T)-m(max(0,x-8*T),x)+.15*m(x,min(d,x+L-8*T)))
+    log.append(f"song {sg['name']}: {d:.0f}s bpm {bpm:.2f} drop {drop:.2f}s bass "+' '.join(f'{m(i,min(d-.1,i+6))/e.max():.2f}' for i in range(0,int(d)-6,6)));return p,max(0,drop-8*T),bpm
 def make(job,clips,log):
-    K=120/job.get('bpm',120);tot=sum(s[1] for s in job['shots'])*K;au=['-i',job['music']] if 'song' not in job else None
-    if au is None:mp,ms=song(job['song'],K,tot,log);au=['-ss',f'{ms:.3f}','-t',f'{tot:.3f}','-i',mp,'-map','0:v','-map','1:a','-af',f'afade=t=out:st={tot-1.2:.3f}:d=1.2']
+    beats=sum(s[1] for s in job['shots'])*2;K=1;au=None
+    if 'song' in job:
+        mp,ms,bpm=song(job['song'],job.get('bpm'),beats,log);K=120/bpm;tot=beats*60/bpm
+        au=['-ss',f'{ms:.3f}','-t',f'{tot:.3f}','-i',mp,'-map','0:v','-map','1:a','-af',f'afade=t=out:st={tot-1.2:.3f}:d=1.2']
+    else:au=['-i',job['music']]
     tr={str(c['id']):track(clips[str(c['id'])],c,log) for c in job['clips'] if 'hsv' in c}
     TX=[(a,b)+text(l,job['accent']) for a,b,l in job['text']];out=f"out/{job['name']}.mp4";lut=np.clip(255*((np.linspace(0,1,256)-.5)*1.1+.5),0,255).astype(np.uint8)
     ff=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r 30 -i -'.split()+au+f'-c:v libx264 -preset medium -crf 22 -maxrate 7M -bufsize 14M -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -shortest {out}'.split(),stdin=subprocess.PIPE)
