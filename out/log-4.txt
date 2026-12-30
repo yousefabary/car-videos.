@@ -1,0 +1,4 @@
+39305253 https://www.pexels.com/download/video/39305253/ -> 200 188550988 
+39392890 https://www.pexels.com/download/video/39392890/ -> 200 168098345 
+song oriental-trap-arabian-epic: 117s bpm 140.01 drop 13.35s bass 0.12 0.11 0.36 0.46 0.44 0.48 0.42 0.44 0.43 0.22 0.11 0.30 0.48 0.44 0.45 0.42 0.44 0.44 0.35
+out/ar-black-drift.mp4 54.9s
