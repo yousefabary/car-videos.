@@ -29,11 +29,11 @@ def main(job):
         sys.path.insert(0,'editor');import track;track.run(ok,log)
     else:
         sys.path.insert(0,'editor');import edit;edit.make(job,ok,log)
-def safe(j):
-    del log[:]
+one=len(sys.argv)>1 and sys.argv[1]!='all'
+if one:jobs=[jobs[int(sys.argv[1])]]
+bad=False
+for j in jobs:
     try:main(j)
-    except Exception:log.append(traceback.format_exc())
-    return list(log)
-from multiprocessing import Pool
-with Pool(3) as P:log=[x for r in P.map(safe,jobs,chunksize=1) for x in r]
-open('out/log.txt','w').write('\n'.join(log));print('\n'.join(log))
+    except Exception:log.append(traceback.format_exc());bad=True
+open(f"out/log{'-'+sys.argv[1] if one else ''}.txt",'w').write('\n'.join(log));print('\n'.join(log))
+sys.exit(1 if bad else 0)
